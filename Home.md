@@ -20,9 +20,15 @@ It depends on the client. Usually though, I'll just alter an existing theme if t
 
 **6. Describe the process of Php code debugging in WordPress.**
 
+Open the wp-config.php file and add define('WP_DEBUG', true);. Save and close the file. Run the code that needs debugging and use the debugger output to locate and solve the problem. Once done, go to the same line of code and change true to false.
+
 **7. How would you deploy any code changes to the production server?**
 
+I'd use DeployBot for automated deployment by linking it to the GitHub repo where the code is stored, compiling dependencies via composer, adding any additional configuration files and then deploying.
+
 **8. You need to make a change to a custom theme and you have the FTP. Describe how you would make the change detailing on every step.**
+
+Got to WebFTP. Select the style.css file from the list in WebFTP, and click on Edit. Make your changes and hit Save. I would then test the website to ensure the changes were processed successfully.
 
 **9. What's the last command you use to send changes to Github?**
 
